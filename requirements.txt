@@ -1,0 +1,11 @@
+streamlit
+sentence-transformers
+faiss-cpu
+PyPDF2
+python-docx
+python-pptx
+transformers
+torch
+scikit-learn
+tqdm
+groq
